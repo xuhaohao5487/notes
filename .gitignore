@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# 附件大文件
+*.pdf
+*.zip
+*.mov
+*.mp4
+
+# 敏感信息
+.env
+.env.*
+secrets*
